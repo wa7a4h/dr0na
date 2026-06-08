@@ -186,7 +186,8 @@ Every Dr0na alert is human-readable by design:
 - [ ] **v0.1 POC** — process, file, network sensors + YARA + Sigma + ONNX model
 - [ ] **v0.2** — browser monitor extension + transparency vault UI
 - [ ] **v0.3** — Windows agent (ETW-based)
-- [ ] **v0.4** — community threat intel hub + rule contributions
+- [ ] **v0.4** — BPF-LSM tamper-resistant mode (survive root compromise)
+- [ ] **v0.5** — Optional LLM analyst layer (Ollama + Phi-4-mini)
 - [ ] **v1.0** — stable, production-ready, single binary install
 
 ---
